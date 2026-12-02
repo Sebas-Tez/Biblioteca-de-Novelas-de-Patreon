@@ -867,6 +867,23 @@
     "adulto": true,
     "etiquetas": ["R18", "Acción", "Romance", "Harem."]
   },
+      {
+    "id": 53,
+    "titulo": "La Sexta Era",
+    "autor": "El Espía Narrador",
+    "genero": "Fantasía",
+    "estado": "En emisión",
+    "capitulos": 500,
+    "descripcion": "",
+    "sinopsis": "Al llegar a un nuevo mundo donde la industria del vapor estaba en auge, heredó un apartamento de tres pisos en la plaza real de la capital, acogió al gato de otra persona y escuchó los susurros en su oído, listo para presenciar esta era misteriosa y extraña. La epopeya de la Sexta Era estaba a punto de comenzar, y detrás del telón, El Elegido estaba destinado a convertirse en leyenda. Dioses antiguos, reliquias, vapor, brujas, detectives, secretos antiguos, la brillantez de la Era... \"¿Te gustaría jugar una ronda de cartas de Roder?\" El tiempo grabó las horas, mientras Silvermoon iluminaba las sombras. Yo compongo tu leyenda, tú me susurras tus versos.",
+    "cover": "img/covers/perfilid53.png",
+    "banner": "img/banners/bannerid53.png",
+    "patreon": "https://www.patreon.com/collection/2524989?view=expanded",
+    "fecha": "2026-12-01",
+    "destacada": false,
+    "adulto": false,
+    "etiquetas": ["Aventura", "Histórico", "Romance", "Sobrenatural"]
+  },
     {
     "id": 2,
     "titulo": "El viaje del hechicero",
