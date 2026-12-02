@@ -901,6 +901,23 @@
     "adulto": false,
     "etiquetas": ["Superpoderes", "Drama", "Transmigración", "Misterio", "Psicología", "Tragedia"]
   },
+      {
+    "id": 55,
+    "titulo": "Mi Empresa de Pesticidas",
+    "autor": "El Espía Narrador",
+    "genero": "Ciencia ficción",
+    "estado": "En emisión",
+    "capitulos": 450,
+    "descripcion": "",
+    "sinopsis": "Mi Empresa de Pesticidas",
+    "cover": "img/covers/perfilid55.png",
+    "banner": "img/banners/bannerid55.png",
+    "patreon": "https://www.patreon.com/collection/2528353?view=expanded",
+    "fecha": "2026-12-02",
+    "destacada": false,
+    "adulto": false,
+    "etiquetas": ["Transmigración", "Sistema", "Acción", "Gestión Empresarial", "Fantasía"]
+  },
     {
     "id": 2,
     "titulo": "El viaje del hechicero",
