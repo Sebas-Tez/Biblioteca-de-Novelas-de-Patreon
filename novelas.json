@@ -833,6 +833,23 @@
     "adulto": false,
     "etiquetas": ["Acción", "Aventura", "Drama", "Harem", "Maduro", "Ficción"]
   },
+      {
+    "id": 51,
+    "titulo": "Mi Empresa de Pesticidas",
+    "autor": "El Espía Narrador",
+    "genero": "Fantasía",
+    "estado": "En emisión",
+    "capitulos": 100,
+    "descripcion": "",
+    "sinopsis": "[El Reino Divino desciende globalmente]  El minero de oro profesional Yang Ling solo quería relajarse en el juego \"God Realm\", pero descubrió que el entorno era terrible y no podía desconectarse..  Sin otra opción, por su propia seguridad, solo podía comenzar a minar para subir de nivel y asignar puntos de habilidad, haciendo todo lo posible para sobrevivir.!",
+    "cover": "img/covers/perfilid51.png",
+    "banner": "img/banners/bannerid51.png",
+    "patreon": "https://www.patreon.com/collection/2470728?view=expanded",
+    "fecha": "2026-10-30",
+    "destacada": false,
+    "adulto": false,
+    "etiquetas": ["Novela de Acción", "Aventura", "Fantasía", "Artes Marciales", "Juego."]
+  },
     {
     "id": 2,
     "titulo": "El viaje del hechicero",
